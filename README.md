@@ -2,7 +2,7 @@
 ## Blockquotes
 > Coded it out of excitement, pretty simple small application. It could for sure be re-developed to handle many other functionalies and scenarios in the future.
 ### Here's how it looks
-!(/image/image.png)
+![](/image/image.png)
 ### Key/Mouse binds
 * There's a toggle button add, remove and move a point:
   * Add/Remove toggle:
