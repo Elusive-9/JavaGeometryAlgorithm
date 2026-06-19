@@ -1,6 +1,6 @@
 # _Simple Bezier curve_ **creation and visualization.**
 ## Blockquotes
-> Coded it out of excitement, pretty simple small application. It could for sure be re-developed to handle many other functionalies and scenarios in the future.
+> Coded it out of excitement, pretty simple small application. It could for sure be re-developed to handle many other functionalies and scenarios in the future. DISCLAIMER: By no means I think that's the best or most optimized code, I just did it for fun.
 ### Here's how it looks
 ![](/image/image.png)
 ### Key/Mouse binds
